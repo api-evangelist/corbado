@@ -92,6 +92,43 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Corbado Agentic Access](https://apis.io/agentic-access/corbado/corbado-agentic-access/)
 
+#### JSON Schema (26)
+
+The data models the API reads and writes.
+
+- [ConnectToken](https://apis.io/schemas/corbado/corbado-connect-token/)
+- [ConnectTokenCreateReq](https://apis.io/schemas/corbado/corbado-connect-token-create-req/)
+- [ConnectTokenList](https://apis.io/schemas/corbado/corbado-connect-token-list/)
+- [ConnectTokenUpdateReq](https://apis.io/schemas/corbado/corbado-connect-token-update-req/)
+- [CredentialList](https://apis.io/schemas/corbado/corbado-credential-list/)
+- [ExportDownloadLink](https://apis.io/schemas/corbado/corbado-export-download-link/)
+- [ExportList](https://apis.io/schemas/corbado/corbado-export-list/)
+- [GenericRsp](https://apis.io/schemas/corbado/corbado-generic-rsp/)
+- [Identifier](https://apis.io/schemas/corbado/corbado-identifier/)
+- [IdentifierCreateReq](https://apis.io/schemas/corbado/corbado-identifier-create-req/)
+- [IdentifierList](https://apis.io/schemas/corbado/corbado-identifier-list/)
+- [IdentifierUpdateReq](https://apis.io/schemas/corbado/corbado-identifier-update-req/)
+- [PasskeyAppendStartReq](https://apis.io/schemas/corbado/corbado-passkey-append-start-req/)
+- [PasskeyData](https://apis.io/schemas/corbado/corbado-passkey-data/)
+- [PasskeyEvent](https://apis.io/schemas/corbado/corbado-passkey-event/)
+- [PasskeyEventCreateReq](https://apis.io/schemas/corbado/corbado-passkey-event-create-req/)
+- [PasskeyEventList](https://apis.io/schemas/corbado/corbado-passkey-event-list/)
+- [PasskeyFinishReq](https://apis.io/schemas/corbado/corbado-passkey-finish-req/)
+- [PasskeyLoginStartReq](https://apis.io/schemas/corbado/corbado-passkey-login-start-req/)
+- [PasskeyStartRsp](https://apis.io/schemas/corbado/corbado-passkey-start-rsp/)
+- [PasskeyVerifySignedDataReq](https://apis.io/schemas/corbado/corbado-passkey-verify-signed-data-req/)
+- [SessionList](https://apis.io/schemas/corbado/corbado-session-list/)
+- [User](https://apis.io/schemas/corbado/corbado-user/)
+- [UserCreateReq](https://apis.io/schemas/corbado/corbado-user-create-req/)
+- [UserList](https://apis.io/schemas/corbado/corbado-user-list/)
+- …and 1 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Corbado Context](https://apis.io/jsonld/corbado/corbado-context/)
+
 #### Collections (8)
 
 Postman and Open Collection request collections.
@@ -104,6 +141,12 @@ Postman and Open Collection request collections.
 - [Corbado Backend ConnectTokens Passkeys API](https://apis.io/collections/corbado/open-corbado-passkeys-api/)
 - [Corbado Backend ConnectTokens Sessions API](https://apis.io/collections/corbado/open-corbado-sessions-api/)
 - [Corbado Backend ConnectTokens Users API](https://apis.io/collections/corbado/open-corbado-users-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Corbado API Rules](https://apis.io/rules/corbado/corbado-rules/)
 
 #### Security (4)
 
@@ -138,23 +181,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.corbado.com)
 - [Documentation](https://docs.corbado.com)
+- [Getting started](https://docs.corbado.com/corbado-connect/overview/getting-started)
+- [API reference](https://docs.corbado.com/api-reference/overview)
+- [Pricing](https://www.corbado.com/pricing)
+- [Sign up](https://www.corbado.com/observe/sign-up-and-recovery)
 - [Blog](https://www.corbado.com/blog)
+- [Security](https://www.corbado.com/security)
+- [Compliance](https://trust.corbado.com/)
+- [Terms of service](https://www.corbado.com/terms)
+- [Privacy policy](https://www.corbado.com/privacy-policy)
 - [GitHub](https://github.com/corbado)
 
 ## API Evangelist rating
 
-**Kin Score 30.6** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 35.8** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 50.4 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Discoverability | 73.2 |
+| Contract quality | 55.2 |
+| Contract governance | 13.6 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 15.8 |
+| Access clarity | 17.0 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 27.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -164,8 +215,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -177,6 +228,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 22.5** — Horizontal (data, software, accessibility, platform)
 
